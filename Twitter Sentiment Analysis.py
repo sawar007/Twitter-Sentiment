@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 # coding: utf-8
+import os
 
 # In[1]:
 
@@ -21,12 +22,12 @@ plt.style.use('fivethirtyeight')
 # In[3]:
 
 
-consumer_key = "8tcSQzvzZLRA0ltJZ3XE4siMy"
-consumer_secret = "wyiLbp1hQ5gYzANlPnlpr1SHDsK9ry8OquO1U348kWJQCBkyEp"
+consumer_key = os.environ["TWITTER_CONSUMER_KEY"]
+consumer_secret = os.environ["TWITTER_CONSUMER_SECRET"]
 
 # Access token and secret given by twitter with API
-access_token = "3163679389-Cf4OiF6Qs2UFfeXg7ACwSkJMNEircIfUrhJXUKg"
-access_secret = "7Eld3oQpXgCMA01SBoTGJBlsJLhLhnoJ7SryXn7irGHVX"
+access_token = os.environ["TWITTER_ACCESS_TOKEN"]
+access_secret = os.environ["TWITTER_ACCESS_SECRET"]
 
 
 # In[4]:
